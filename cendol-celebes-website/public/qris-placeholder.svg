@@ -1,0 +1,20 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="28" fill="#ffffff"/>
+  <rect x="24" y="24" width="352" height="352" rx="20" fill="#f4ffe9" stroke="#155025" stroke-width="8"/>
+  <rect x="58" y="58" width="86" height="86" fill="#155025"/>
+  <rect x="78" y="78" width="46" height="46" fill="#ffdc16"/>
+  <rect x="256" y="58" width="86" height="86" fill="#155025"/>
+  <rect x="276" y="78" width="46" height="46" fill="#ffdc16"/>
+  <rect x="58" y="256" width="86" height="86" fill="#155025"/>
+  <rect x="78" y="276" width="46" height="46" fill="#ffdc16"/>
+  <g fill="#155025">
+    <rect x="176" y="64" width="24" height="24"/><rect x="208" y="64" width="24" height="24"/>
+    <rect x="176" y="96" width="56" height="24"/><rect x="240" y="112" width="24" height="32"/>
+    <rect x="168" y="168" width="24" height="24"/><rect x="208" y="168" width="24" height="24"/><rect x="256" y="168" width="56" height="24"/>
+    <rect x="168" y="208" width="72" height="24"/><rect x="272" y="208" width="24" height="24"/><rect x="320" y="208" width="24" height="24"/>
+    <rect x="176" y="256" width="24" height="88"/><rect x="216" y="256" width="40" height="24"/><rect x="280" y="256" width="64" height="24"/>
+    <rect x="216" y="304" width="24" height="40"/><rect x="264" y="304" width="24" height="24"/><rect x="320" y="304" width="24" height="40"/>
+  </g>
+  <text x="200" y="196" font-family="Arial, sans-serif" font-size="28" font-weight="800" text-anchor="middle" fill="#155025">QRIS</text>
+  <text x="200" y="228" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#155025">GANTI DENGAN QRIS ASLI</text>
+</svg>
